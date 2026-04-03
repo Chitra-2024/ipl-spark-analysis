@@ -1,0 +1,6 @@
+Key Insights from IPL Data Analysis:
+1. Matches per season show a steady increase, indicating league expansion and popularity growth
+2. Certain teams consistently dominate in total wins (e.g., CSK, MI)
+3. Toss decision has a noticeable impact: teams choosing to chase often win more
+4. A small group of batsmen contribute disproportionately high total runs
+5. Some teams have high participation but lower win ratios (inefficiency)
